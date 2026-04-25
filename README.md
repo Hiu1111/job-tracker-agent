@@ -1,8 +1,7 @@
 # Job Tracker Agent
  
 An AI-powered job application tracker built with Python, Flask, and Claude. Track internship applications, get follow-up reminders, and draft professional emails — all through a conversational web interface.
- 
-![Job Tracker Screenshot](screenshot.png)
+
  
 ## Features
  
