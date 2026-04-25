@@ -70,12 +70,12 @@ Open **http://localhost:8080** in your browser.
 ## Usage
  
 ```
-I applied to Stripe as a SWE intern today
+I applied to xyz as a SWE intern today
 Show me all my applications
 What apps need a follow-up?
 Draft a follow-up for Stripe
 Draft a thank you for Airbnb
-Mark Stripe as interviewing
+Mark xyz as interviewing
 ```
  
 ## What I learned
