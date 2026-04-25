@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Job Tracker</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <h1>Job Tracker</h1>
+      <div id="stats-bar" class="stats-bar"></div>
+      <div id="stale-banner" class="stale-banner hidden"></div>
+      <div class="section-label">Applications</div>
+      <div id="job-list"></div>
+    </aside>
+    <main class="chat-area">
+      <div id="messages" class="messages"></div>
+      <div class="input-row">
+        <input id="input" type="text" placeholder="e.g. I applied to Stripe as a SWE intern..." autocomplete="off" />
+        <button id="send-btn" onclick="sendMessage()">Send</button>
+      </div>
+      <div class="suggestions">
+        <button onclick="fill('show all my applications')">Show all apps</button>
+        <button onclick="fill('what needs a follow-up?')">Check follow-ups</button>
+        <button onclick="fill('draft a follow-up for ')">Draft follow-up</button>
+        <button onclick="fill('draft a thank you for ')">Draft thank you</button>
+      </div>
+    </main>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
