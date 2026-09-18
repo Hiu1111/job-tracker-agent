@@ -5,7 +5,7 @@ An AI-powered job application tracker built with Python, Flask, and Claude. Trac
  
 ## Features
  
-- **Natural language input** — log applications by just saying "I applied to Stripe as a SWE intern today"
+- **Natural language input** — log applications by just saying "I applied to xyz as a SWE intern today"
 - **Google Sheets sync** — every application is saved to a live spreadsheet in real time
 - **AI email drafting** — generate follow-up and thank you emails with one command
 - **Smart follow-up alerts** — automatically flags applications with no response after 7 days
